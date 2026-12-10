@@ -1,10 +1,26 @@
 {
   "dealership": "Auto West Bmw",
-  "generated_at": "2026-11-18T18:12:44",
-  "vehicle_count": 269,
+  "generated_at": "2026-12-10T09:18:45",
+  "vehicle_count": 303,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "MINI John Cooper Works 2013 for salein Richmond",
+      "vin": "WMWSU9C54DT379420",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/dbec02caf12b.html",
+      "condition": "used",
+      "price": 16095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "BMW X5 2016 for salein Richmond",
+      "vin": "5UXKR0C52G0P22407",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/eceaca1aa702.html",
+      "condition": "used",
+      "price": 23095.0,
+      "price_currency": "CAD"
+    },
     {
       "name": "BMW X2 2018 for salein Richmond",
       "vin": "WBXYJ5C39JEF70639",
@@ -35,6 +51,14 @@
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/1f07091fc805.html",
       "condition": "used",
       "price": 38095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "BMW M2 CS 2020 for salein Richmond",
+      "vin": "WBS1J3C07L7G49817",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/f1874a95dddd.html",
+      "condition": "used",
+      "price": 73983.0,
       "price_currency": "CAD"
     },
     {
@@ -70,11 +94,43 @@
       "price_currency": "CAD"
     },
     {
+      "name": "BMW X5 2021 for salein Richmond",
+      "vin": "5UXCR6C00M9F36726",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/43b996f4fc0c.html",
+      "condition": "used",
+      "price": 45595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-30 2022 for salein Richmond",
+      "vin": "3MVDMBCL4NM410195",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/5ae940637d45.html",
+      "condition": "used",
+      "price": 26983.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "BMW 330e 2023 for salein Richmond",
+      "vin": "WBA33FS06PFN55673",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/62dcbbc73b61.html",
+      "condition": "used",
+      "price": 33983.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "BMW 3 Series 2023 for salein Richmond",
       "vin": "3MW89FF07P8D13529",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/02c7cbe7f94f.html",
       "condition": "used",
       "price": 41595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "BMW i4 2023 for salein Richmond",
+      "vin": "WBY73AW09PFP37318",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/0fb92325ee0a.html",
+      "condition": "used",
+      "price": 45095.0,
       "price_currency": "CAD"
     },
     {
@@ -86,6 +142,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "BMW M2 2024 for salein Richmond",
+      "vin": "3MF13DM08R8E48919",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/5801568e2178.html",
+      "condition": "used",
+      "price": 72095.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "BMW X7 2024 for salein Richmond",
       "vin": "5UX23EM05R9T47872",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/bc4bf27c2460.html",
@@ -94,11 +158,67 @@
       "price_currency": "CAD"
     },
     {
+      "name": "BMW i4 2024 for salein Richmond",
+      "vin": "WBY33AW05RFT42411",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/b22bc88d079a.html",
+      "condition": "used",
+      "price": 67095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "BMW iX 2024 for salein Richmond",
+      "vin": "WB513CF06RCN92841",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/fb8773346c70.html",
+      "condition": "used",
+      "price": 67095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus TX 2024 for salein Richmond",
+      "vin": "5TDABAB63RS001238",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/35674715e3eb.html",
+      "condition": "used",
+      "price": 82095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "BMW X1 2025 for salein Richmond",
+      "vin": "WBX73EF01S5312587",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/00acc29f1b60.html",
+      "condition": "used",
+      "price": 45095.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "BMW X7 2025 for salein Richmond",
       "vin": "5UX23EM03S9W66693",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/ab423e80ad80.html",
       "condition": "used",
       "price": 96095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda CR-V Hybrid 2025 for salein Richmond",
+      "vin": "2HKRS6H9XSH217052",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/e0d26ec029d2.html",
+      "condition": "used",
+      "price": 42095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Sienna 2025 for salein Richmond",
+      "vin": "5TDGRKEC1SS232593",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/e79c0deee209.html",
+      "condition": "used",
+      "price": 53095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "BMW 3 Series 2026 for salein Richmond",
+      "vin": "3MW89CW09T8F94757",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/bd65154e68bd.html",
+      "condition": "used",
+      "price": 56095.0,
       "price_currency": "CAD"
     },
     {
@@ -212,17 +332,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2015 Jeep Grand Cherokee ",
-      "vin": "1C4RJFBG8FC224285",
-      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/6261c9dd43c9.html",
-      "year": 2015,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 16983.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 BMW 3 Series 328i Xdrivein Richmond",
       "vin": "WBA8E3C58GK504949",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/ff5f0f92f825.html",
@@ -242,6 +351,17 @@
       "model": "3 Series",
       "condition": "used",
       "price": 16095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2016 BMW X5 Xdrive35iin Richmond",
+      "vin": "5UXKR0C52G0P22407",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/f0d8eb39bf81.html",
+      "year": 2016,
+      "make": "BMW",
+      "model": "X5",
+      "condition": "used",
+      "price": 23095.0,
       "price_currency": "CAD"
     },
     {
@@ -465,6 +585,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 BMW X5 Xdrive40iin Richmond",
+      "vin": "5UXCR6C00M9F36726",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/f7420c06d55f.html",
+      "year": 2021,
+      "make": "BMW",
+      "model": "X5",
+      "condition": "used",
+      "price": 45595.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 MINI 3 door ",
       "vin": "WMWXR9C01M2M99077",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/b51e2c4974ed.html",
@@ -531,6 +662,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 BMW X5 Xdrive40iin Richmond",
+      "vin": "5UXCR6C05N9N35442",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/43fcf5a49956.html",
+      "year": 2022,
+      "make": "BMW",
+      "model": "X5",
+      "condition": "used",
+      "price": 44095.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 BMW X5 ",
       "vin": "5UXTA6C07N9N40939",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/8e8c908e546c.html",
@@ -564,6 +706,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 BMW 330e Xdrivein Richmond",
+      "vin": "WBA33FS06PFN55673",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/894c73559ca4.html",
+      "year": 2023,
+      "make": "BMW",
+      "model": "330e Xdrivein Richmond",
+      "condition": "used",
+      "price": 33983.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 BMW 330e Xdrivein Richmond",
+      "vin": "WBA33FS01PFP14163",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/e578e0d7ce70.html",
+      "year": 2023,
+      "make": "BMW",
+      "model": "330e Xdrivein Richmond",
+      "condition": "used",
+      "price": 43095.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 BMW 3 Series 330i Xdrivein Richmond",
       "vin": "3MW89FF07P8D13529",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/33ff8cef3ac0.html",
@@ -583,6 +747,17 @@
       "model": "4 Series",
       "condition": "used",
       "price": 43095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 BMW 4 Series 430i Xdrivein Richmond",
+      "vin": "WBA43AT02PCL66297",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/1c3edcf492cb.html",
+      "year": 2023,
+      "make": "BMW",
+      "model": "4 Series",
+      "condition": "used",
+      "price": 52095.0,
       "price_currency": "CAD"
     },
     {
@@ -652,6 +827,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 BMW X3 Xdrive30iin Richmond",
+      "vin": "5UX53DP00P9P97607",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/0c66985cecc3.html",
+      "year": 2023,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "used",
+      "price": 40095.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 BMW X3 ",
       "vin": "5UX53DP05P9P97523",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/1174ff377212.html",
@@ -707,6 +893,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 BMW i4 Edrive40in Richmond",
+      "vin": "WBY73AW02PFN66069",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/cc5cb43c3bde.html",
+      "year": 2023,
+      "make": "BMW",
+      "model": "i4",
+      "condition": "used",
+      "price": 48095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 BMW i4 Edrive40in Richmond",
+      "vin": "WBY73AW09PFP37318",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/fe09c5854017.html",
+      "year": 2023,
+      "make": "BMW",
+      "model": "i4",
+      "condition": "used",
+      "price": 45095.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 BMW iX Xdrive40in Richmond",
       "vin": "WB513CF09PCK55416",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/1bcc652e2df2.html",
@@ -726,6 +934,17 @@
       "model": "iX",
       "condition": "used",
       "price": 61095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 BMW iX 40 Xdrivein Richmond",
+      "vin": "WB513CF0XPCL82014",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/2c78bd55e630.html",
+      "year": 2023,
+      "make": "BMW",
+      "model": "iX",
+      "condition": "used",
+      "price": 59095.0,
       "price_currency": "CAD"
     },
     {
@@ -883,6 +1102,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 BMW X1 Xdrive28iin Richmond",
+      "vin": "WBX73EF09R5Y29730",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/7a06ea9b27a8.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "X1",
+      "condition": "used",
+      "price": 43095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 BMW X1 Xdrive28iin Richmond",
+      "vin": "WBX73EF01R5Z08471",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/1ae8ce788b62.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "X1",
+      "condition": "used",
+      "price": 43095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 BMW X1 Xdrive28iin Richmond",
+      "vin": "WBX73EF01R5Y64293",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/cd7898271765.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "X1",
+      "condition": "used",
+      "price": 46095.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 BMW X1 ",
       "vin": "WBX73EF09R5Y29730",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/41e913416e90.html",
@@ -1004,6 +1256,50 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 BMW X3in Richmond",
+      "vin": "5UX63DP03R9U57715",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/dcd921aed783.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "X3in Richmond",
+      "condition": "used",
+      "price": 52095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 BMW X3 Xdrive30iin Richmond",
+      "vin": "5UX53DP01R9W28974",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/4149b906fb21.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "used",
+      "price": 47095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 BMW X3 Xdrive30iin Richmond",
+      "vin": "5UX53DP02R9W10743",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/c0837d25e99a.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "used",
+      "price": 51095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 BMW X3 Xdrive30ein Richmond",
+      "vin": "5UX63DP04R9W30447",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/cc6eeaf19470.html",
+      "year": 2024,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "used",
+      "price": 46595.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 BMW X3 ",
       "vin": "5UX53DP01R9W81447",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/f24b6942d678.html",
@@ -1114,6 +1410,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 BMW X1in Richmond",
+      "vin": "WBX73EF01S5312587",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/a6fbc82bd6bb.html",
+      "year": 2025,
+      "make": "BMW",
+      "model": "X1in Richmond",
+      "condition": "used",
+      "price": 45095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 BMW X3 30 Xdrivein Richmond",
+      "vin": "5UX53GP00S9Y12942",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/900d4e7e0018.html",
+      "year": 2025,
+      "make": "BMW",
+      "model": "X3",
+      "condition": "used",
+      "price": 50095.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 BMW X7 Xdrive40iin Richmond",
       "vin": "5UX23EM03S9W66693",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/e56ee591c872.html",
@@ -1128,17 +1446,6 @@
       "name": "2025 BMW i4 M50in Richmond",
       "vin": "WBY33HD09SFV08110",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/208a2de4ba0f.html",
-      "year": 2025,
-      "make": "BMW",
-      "model": "i4",
-      "condition": "used",
-      "price": 81095.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 BMW i4 ",
-      "vin": "WBY33HD09SFV08110",
-      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/336e0bdaa6de.html",
       "year": 2025,
       "make": "BMW",
       "model": "i4",
@@ -1427,91 +1734,91 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X2 ",
+      "name": "2026 BMW X2in Richmond",
       "vin": "WBX63GM05T5512335",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/ea49055eefee.html",
       "year": 2026,
       "make": "BMW",
-      "model": "X2",
+      "model": "X2in Richmond",
       "condition": "used",
-      "price": 66776.0,
+      "price": 59864.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X3 ",
-      "vin": "5UX53GP00T9240272",
+      "name": "2026 BMW X3in Richmond",
+      "vin": "5UX73GP0XT9438950",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/b8d1c4dff088.html",
       "year": 2026,
       "make": "BMW",
-      "model": "X3",
+      "model": "X3in Richmond",
       "condition": "used",
-      "price": 73726.0,
+      "price": 67364.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X5 ",
-      "vin": "5UX23EU03T9266358",
+      "name": "2026 BMW X5in Richmond",
+      "vin": "5UX23EU01T9292263",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/082170d7d6ff.html",
       "year": 2026,
       "make": "BMW",
-      "model": "X5",
+      "model": "X5in Richmond",
       "condition": "used",
-      "price": 93864.0,
+      "price": 93464.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X5 M ",
+      "name": "2026 BMW X5 Min Richmond",
       "vin": "5YM13ET05T9283748",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/520240f96299.html",
       "year": 2026,
       "make": "BMW",
       "model": "X5",
       "condition": "used",
-      "price": 176637.0,
+      "price": 154864.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X5 ",
+      "name": "2026 BMW X5 PHEVin Richmond",
       "vin": "5UX43EU05T9223407",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/31ca9e919278.html",
       "year": 2026,
       "make": "BMW",
       "model": "X5",
       "condition": "used",
-      "price": 104637.0,
+      "price": 105464.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X6 ",
+      "name": "2026 BMW X6in Richmond",
       "vin": "5UX33EX09T9165681",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/cdf086719586.html",
       "year": 2026,
       "make": "BMW",
-      "model": "X6",
+      "model": "X6in Richmond",
       "condition": "used",
-      "price": 119771.0,
+      "price": 106557.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X6 M ",
+      "name": "2026 BMW X6 Min Richmond",
       "vin": "5YM23ET07T9348149",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/252f3f545b3a.html",
       "year": 2026,
       "make": "BMW",
       "model": "X6",
       "condition": "used",
-      "price": 191277.0,
+      "price": 166864.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 BMW X7 ",
+      "name": "2026 BMW X7in Richmond",
       "vin": "5UX43EM08T9560153",
       "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/5fae0e9193eb.html",
       "year": 2026,
       "make": "BMW",
-      "model": "X7",
+      "model": "X7in Richmond",
       "condition": "used",
-      "price": 207357.0,
+      "price": 129357.0,
       "price_currency": "CAD"
     },
     {
@@ -1565,6 +1872,28 @@
       "model": "iX",
       "condition": "used",
       "price": 104277.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW 3 Series 330i Xdrivein Richmond",
+      "vin": "3MW89CW09T8F94757",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/d82f7ab1fabe.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "3 Series",
+      "condition": "used",
+      "price": 56095.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 BMW 3 Series 330i Xdrivein Richmond",
+      "vin": "3MW89CW03T8F94687",
+      "url": "https://willyml1979-dotcom.github.io/auto-west-bmw-mirror/used/91378f101407.html",
+      "year": 2026,
+      "make": "BMW",
+      "model": "3 Series",
+      "condition": "used",
+      "price": 58095.0,
       "price_currency": "CAD"
     },
     {
